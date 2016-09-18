@@ -64,18 +64,14 @@ h1 {}
 
 ## Resources
 
-[css selector cheat sheet](http://www.cheetyr.com/css-selectors)
+- [css selector cheat sheet](http://www.cheetyr.com/css-selectors)
 Lookup some simple CSS selectors
-
-[caniuse](http://caniuse.com)
+- [caniuse](http://caniuse.com)
 Find what CSS properties are supported in various browsers
-
-[lesstester](http://lesstester.com/)
+- [lesstester](http://lesstester.com/)
 Try out LESS in your browser
-
-[MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 Mozilla Developer Network CSS resource. Super useful for finding out about properties and CSS best practice
-
-[LESSCSS site](http://lesscss.org/)
+- [LESSCSS site](http://lesscss.org/)
 Docs site for LESS
 
