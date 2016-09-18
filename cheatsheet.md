@@ -74,4 +74,5 @@ Try out LESS in your browser
 Mozilla Developer Network CSS resource. Super useful for finding out about properties and CSS best practice
 - [LESSCSS site](http://lesscss.org/)
 Docs site for LESS
+- [SVG Use With External Source](https://css-tricks.com/svg-use-with-external-reference-take-2/)
 
