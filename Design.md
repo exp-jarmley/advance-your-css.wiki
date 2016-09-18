@@ -4,8 +4,10 @@
 ![Back](https://lh3.googleusercontent.com/GiHxII-nHvVTQcyQJOxlj_HMBE9nTGmBlqzg8tJSgvVJQZfmOs_Uz4D98vDwM-doiMoKcE-bmXhvAuo=w2814-h1464-rw)
 ## Artwork file
 [Artwork file in ai format](https://drive.google.com/open?id=0B4eaJnUM1Pv_M1hCeG80d2xsUFk)
+
 ## Notes
 - Each side is 960x600px (96x60rem)
+
 ### Colours
 - Bright yellow #FFDE17
 - Burnt orange #F15A29
@@ -13,12 +15,14 @@
 - Rusty red #BE1E2D
 - White #fff
 - Black #000
+
 ### Front
 - Yellow border is 6px wide
 - Main heading is 96px Jenna Sue
 - Button text is 18px Open Sans
 - Avatar is 295px with border, 200px without
 - There is a 185px black to transparent gradient on the bottom of the image to highlight the button text
+
 ### Back
 - Orange border is 2px wide
 - Message text is 58px Jenna Sue
