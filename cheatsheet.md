@@ -75,4 +75,5 @@ Mozilla Developer Network CSS resource. Super useful for finding out about prope
 - [LESSCSS site](http://lesscss.org/)
 Docs site for LESS
 - [SVG Use With External Source](https://css-tricks.com/svg-use-with-external-reference-take-2/) A good reference for the SVG `<use/>` spec
+- [Google Fonte](https://fonts.google.com/) Great font resource that's recently been redesigned
 
