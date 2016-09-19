@@ -22,6 +22,14 @@
 
 ## Week 2
 
+- Add the `@font-face` rules neccesary to bring all the custom typefaces in
+- Create some rudimentary normalize styles to shave off things like margins and padding that browsers add to elements in slightly different ways
+- Start on the front of the postcard! 
+-- Set a width and a height for the front
+-- Use the `background: {...}` property to bring the beach image in
+-- Create the yellow border
+-- Add your facebook avatar to the front
+
 ## Week 3
 
 ## Week 4
