@@ -32,3 +32,11 @@
 - 1px dashed black line in the middle to separate the list and the message
 - Stamp is 142x106px
 - Background pattern is 175x175px
+
+### Available fonts
+- [Jenna Sue](https://www.fontsquirrel.com/fonts/jenna-sue?q%5Bterm%5D=jenna+sue&q%5Bsearch_check%5D=Y) Used in design
+- [Fredoka One](https://fonts.google.com/specimen/Fredoka+One)
+- [Pacifico](https://fonts.google.com/specimen/Pacifico)
+- [Grand Hotel](https://fonts.google.com/specimen/Grand+Hotel)
+- [Indie Flower](https://fonts.google.com/specimen/Indie+Flower)
+- [Seaside Resort](https://www.fontsquirrel.com/fonts/seasideresortnf)
