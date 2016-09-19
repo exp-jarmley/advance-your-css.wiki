@@ -17,9 +17,8 @@
 - Start our project
 	- Run NPM install
 - Code time!
-	- Create our normalize styles
-	- Create our base styles
-	- Use some LESS colour variables
+	- Use LESS and CSS comments to plan out out CSS file
+	- Create LESS colour variables for all the colours we need
 
 ## Week 2
 
