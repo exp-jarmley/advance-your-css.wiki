@@ -15,7 +15,7 @@ Use the ITCSS principal (Inverted Triangle CSS). Like an inverted triangle the b
 
 ### 2. How we write a ruleset
 
-For more information see the CSS writing guide on the uitk wiki
+For more information see the [CSS Coding Standards on the UITK wiki](https://ewegithub.sb.karmalab.net/EWE/uitoolkit/wiki/UITK-Coding-Standards#css--less)
 
 - All selectors should be on a new line
 - All prop/value pairs should be on a new line
