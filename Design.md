@@ -34,6 +34,7 @@
 - Background pattern is 175x175px
 
 ### Available fonts
+The following fonts are in the repo but you can download your own if you'd like! See the cheatsheet for font foundry links
 - [Jenna Sue](https://www.fontsquirrel.com/fonts/jenna-sue?q%5Bterm%5D=jenna+sue&q%5Bsearch_check%5D=Y) Used in design
 - [Fredoka One](https://fonts.google.com/specimen/Fredoka+One)
 - [Pacifico](https://fonts.google.com/specimen/Pacifico)
