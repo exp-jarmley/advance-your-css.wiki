@@ -3,7 +3,7 @@
 8 weeks course. Making a flippable postcard
 
 ## Week 1
-
+[week 1 styles.less](https://gist.github.com/exp-jarmley/f133a4a606e1e1f3f0c7b852840ae7a8)
 - What are we going to build?
  	- An interactive postcard
  	- All the HTML and JS has been built for you so we can just ocncentrate on CSS
@@ -19,10 +19,11 @@
 - Code time!
 	- Use LESS and CSS comments to plan out out CSS file
 	- Create LESS colour variables for all the colours we need
+        - Add the `@font-face` rules necessary to bring all the custom typefaces in
+        - Add our custom `font-family` to the `body` element
 
 ## Week 2
 
-- Add the `@font-face` rules neccesary to bring all the custom typefaces in
 - Create some rudimentary normalize styles to shave off things like margins and padding that browsers add to elements in slightly different ways
 - Start on the front of the postcard! 
     - Set a width and a height for the front
