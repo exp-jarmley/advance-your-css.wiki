@@ -32,6 +32,9 @@
 
 ## Week 3
 
+- Use svg `<use />` to bring in the sun icon to go behind the avatar, and the icon for the flip button
+- Add the styling necessary to finish the flip button and avatar
+
 ## Week 4
 
 ## Week 5
