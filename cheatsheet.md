@@ -75,5 +75,10 @@ Mozilla Developer Network CSS resource. Super useful for finding out about prope
 - [LESSCSS site](http://lesscss.org/)
 Docs site for LESS
 - [SVG Use With External Source](https://css-tricks.com/svg-use-with-external-reference-take-2/) A good reference for the SVG `<use/>` spec
-- [Google Fonte](https://fonts.google.com/) Great font resource that's recently been redesigned
+
+## Font foundries
+- [Google Fonts](https://fonts.google.com/) Great free font resource that's recently been redesigned
+- [FontSquirrel](https://www.fontsquirrel.com/) Great free font resource
+- [League of Movable Type](https://www.theleagueofmoveabletype.com/) Super Hipster font resource
+- [Lost Type Co-Op](http://www.losttype.com/browse/) Even more hipster beautiful fonts
 
