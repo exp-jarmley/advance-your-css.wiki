@@ -21,15 +21,15 @@
 
 ### Front
 - Yellow border is 6px wide
-- Main heading is 96px Jenna Sue
+- Main heading is 96px (78px small screen) Jenna Sue
 - Button text is 18px Open Sans
 - Avatar is 295px with border, 200px without
 - There is a 185px black to transparent gradient on the bottom of the image to highlight the button text
 
 ### Back
 - Orange border is 2px wide
-- Message text is 58px Jenna Sue
-- Highlights title is 64px Jenna Sue
+- Message text is 58px (48px small screen) Jenna Sue
+- Highlights title is 64px (60px small screen) Jenna Sue
 - List is 42px Jenna Sue; bullets are 90px square with 50px Jenna Sue numeral
 - List bullets are coloured: Burnt Orange, Bright Red, Rusty Red
 - 1px dashed black line in the middle to separate the list and the message
