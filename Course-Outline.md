@@ -23,6 +23,7 @@
         - Add our custom `font-family` to the `body` element
 
 ## Week 2
+[week 2 styles.less](https://gist.github.com/exp-jarmley/f133a4a606e1e1f3f0c7b852840ae7a8#file-styles-week2-less)
 
 - Create some rudimentary normalize styles to shave off things like margins and padding that browsers add to elements in slightly different ways
 - Start on the front of the postcard! 
