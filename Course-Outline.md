@@ -35,6 +35,7 @@
 ## Week 3
 
 - Use svg `<use />` to bring in the sun icon to go behind the avatar
+  - Hide the svg wrapper element. Thinking ITCSS this is a trump / layout class so where would this go?
 - Replace the `avatar-2x` (400x400px) and `avatar` (200x200px) with your own facebook avatar using [pixlr for Chrome](https://chrome.google.com/webstore/detail/pixlr-editor/icmaknaampgiegkcjlimdiidlhopknpk?hl=en)
 - Size the avatar with background to the correct size and  for mobile first and position the avatar in the center (see design notes)
   - The image isn't rounded. Check MDN for a CSS property that would allow you to make it round.
