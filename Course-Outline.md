@@ -34,8 +34,15 @@
 
 ## Week 3
 
-- Use svg `<use />` to bring in the sun icon to go behind the avatar, and the icon for the flip button
-- Add the styling necessary to finish the flip button and avatar
+- Use svg `<use />` to bring in the sun icon to go behind the avatar
+- Replace the `avatar-2x` (400x400px) and `avatar` (200x200px) with your own facebook avatar using [pixlr for Chrome](https://chrome.google.com/webstore/detail/pixlr-editor/icmaknaampgiegkcjlimdiidlhopknpk?hl=en)
+- Size the avatar with background to the correct size and  for mobile first and position the avatar in the center (see design notes)
+  - The image isn't rounded. Check MDN for a CSS property that would allow you to make it round.
+  - To layer the avatar image over the svg background and to position the avatar image in the middle you'll need to use
+    - [Absolute positioning](https://developer.mozilla.org/en/docs/Web/CSS/position)
+    - z-index (layering for absolute positioning elements)
+    - Centering an absolutely positioned element using [negative margins](http://www.vanseodesign.com/blog/demo/vertical-centering/positioning-margins.php)
+- Ensure the `.postcard-section-headergroup` element sits within the `.postcard-section` element. For this, we are going to use flexbox. This is a new CSS layout model. I'd suggest playing [Flexbox Froggy](http://flexboxfroggy.com/) to wrap your heads round the concepts
 
 ## Week 4
 
