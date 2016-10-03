@@ -19,6 +19,12 @@
 - White #fff
 - Black #000
 
+### Media query breakpoints
+- Mobile (320px min width)
+- Small tablet (492px min width)
+- Large Tablet (726px min width)
+- Desktop (960px min width)
+
 ### Front
 - Yellow border is 6px wide
 - Main heading is 96px (78px small screen) Jenna Sue
