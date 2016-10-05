@@ -14,7 +14,7 @@ Docs site for LESS
 
 ## SVG
 - [SVG Use With External Source](https://css-tricks.com/svg-use-with-external-reference-take-2/) A good reference for the SVG `<use/>` spec
-- [Styling SVG use with CSS](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
+- [Styling SVG use with CSS](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) Great article on styling SVG `<use/>` with css
 
 ## Font foundries
 - [Google Fonts](https://fonts.google.com/) Great free font resource that's recently been redesigned
