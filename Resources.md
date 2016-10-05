@@ -1,5 +1,6 @@
 Useful articles and resources!
 
+## CSS/LESS
 - [css selector cheat sheet](http://www.cheetyr.com/css-selectors)
 Lookup some simple CSS selectors
 - [caniuse](http://caniuse.com)
@@ -10,6 +11,8 @@ Try out LESS in your browser
 Mozilla Developer Network CSS resource. Super useful for finding out about properties and CSS best practice
 - [LESSCSS site](http://lesscss.org/)
 Docs site for LESS
+
+## SVG
 - [SVG Use With External Source](https://css-tricks.com/svg-use-with-external-reference-take-2/) A good reference for the SVG `<use/>` spec
 - [Styling SVG use with CSS](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 
