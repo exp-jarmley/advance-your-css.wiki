@@ -26,13 +26,15 @@
 - Desktop (960px min width)
 
 ### Front
-- Yellow border is 6px wide
-- Main heading is 96px (78px small screen) Jenna Sue
+- Yellow border is 6px wide (large screen only)
+- Main heading is Jenna Sue in:
+  - 50px (small screen)
+  - 80px (large screen) 
 - Button text is 18px Open Sans
 - Avatar:
-  - 200px with border, 125px without (small screen)
-  - 295px with border, 200px without (large screen)
-- There is a 185px black to transparent gradient on the bottom of the image to highlight the button text
+  - 200px for container with sun; 125px for avatar image (small screen)
+  - 295px for container with sun; 200px for avatar image (large screen)
+- There is a 185px black to transparent gradient on the bottom of the image to highlight the button text (large screen only)
 
 ### Back
 - Orange border is 2px wide
