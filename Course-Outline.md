@@ -48,9 +48,9 @@
 ## Week 4
 
 1. Grab the media query sizes from the wiki and create some variables with them. 
-   - Em size for the viewport is always 16 as they are taken from outside <body> or <html> tags. 
+   - Em size for the viewport is always 16 as they are taken from outside `<body>` or `<html>` tags. 
    - To convert to em, we can employ some LESS math again (size/16) and also use a [LESS function](http://lesscss.org/functions/#misc-functions-unit). Functions are built-in to LESS and output values within the “value” part of a CSS prop/value pair. They come in the form of keywords with arguments ie: `function(@arg)`.
-2. Now, we can create our first media query. Media queries use the `@` symbol, just like @font-face. While @font-face is storing a reference to a font-family you want to use, @media is asking the browser to behave differently depending on the condition you pass it.
+2. Now, we can create our first media query. Media queries use the `@` symbol, just like `@font-face`. While `@font-face` is storing a reference to a font-family you want to use, `@media` is asking the browser to behave differently depending on the condition you pass it.
 
 In terms of `@media` the conditions are all based around the output device. 
 
@@ -113,6 +113,8 @@ p{
 ```
 
 So, let’s use these to adjust the avatar image size for small tablet.
+
+
 
 ## Week 5
 
