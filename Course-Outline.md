@@ -47,6 +47,73 @@
 
 ## Week 4
 
+1. Grab the media query sizes from the wiki and create some variables with them. 
+   - Em size for the viewport is always 16 as they are taken from outside <body> or <html> tags. 
+   - To convert to em, we can employ some LESS math again (size/16) and also use a [LESS function](http://lesscss.org/functions/#misc-functions-unit). Functions are built-in to LESS and output values within the “value” part of a CSS prop/value pair. They come in the form of keywords with arguments ie: `function(@arg)`.
+2. Now, we can create our first media query. Media queries use the `@` symbol, just like @font-face. While @font-face is storing a reference to a font-family you want to use, @media is asking the browser to behave differently depending on the condition you pass it.
+
+In terms of `@media` the conditions are all based around the output device. 
+
+Starting super basic, we could go:
+
+```
+@media screen {
+p {
+    Color: red;
+  }	
+}
+@media print {
+p {
+    Color: blue
+  }	
+}
+```
+
+Here, we are asking the browser to color a paragraph red on a screen (which is any visual output: A monitor, a mobile device) and then blue if the webpage is printed.
+
+For a long time, this was all we had, but around 2010 support for additional queries where you could pass in viewport width, viewport height, device orientation and later, device density started gaining traction. So, today we’ll be using these additional arguments to adjust our design for ever bigger screens. Here’s what these additional arguments look like:
+
+```
+@media screen and (min-width: 500px) {
+  P {
+    color: yellow;
+  }	
+}
+```
+
+That means, at any screen output with a minimum width of 500px, color a paragraph yellow.
+
+Now, it used to be the case that you’d write all your rules then stick media queries at the bottom. However, with some less variables, somethign called “bubbling” and a gulp task called “combine mq” (which I’ll add next week), we can work at a more macro level, creating multiple queries in each rule block so that behaviour for each tiny piece is more tightly coupled. Eg: 
+
+
+```
+@smallTablet: unit(760/16,em);
+
+/** 
+* Without bubbling 
+**/
+p{
+	color: red;
+}
+@media screen and(min-width: @smallTablet) {
+  p {
+    color: blue;
+  }
+}
+
+/** 
+* With bubbling 
+**/
+p{
+  color: red;
+  @media screen and(min-width: @smallTablet) {
+    color: blue;
+  } 
+}
+```
+
+So, let’s use these to adjust the avatar image size for small tablet.
+
 ## Week 5
 
 ## Week 6
