@@ -112,7 +112,7 @@ p{
 }
 ```
 
-**So, let’s use these to adjust the avatar image size for small tablet.**
+**So, let’s use these to adjust the avatar image size for a larger device size. You figure what query feels right :)**
 
 3. Next challenge: ensure the `.postcard-section` elements have the correct height at whatever breakpoint you think is best. We need to use the correct css property here. We don't want to give a fixed height as content may get larger and flow past the postcard side boundry. We need to set a minimum height that can get larger if the content needs. What would we use here?
 4. Give the `.postcard-section-title` element a colour and font size (see design). Again, here we can use another macro query to start it at mobile size then adjust it outwards.
