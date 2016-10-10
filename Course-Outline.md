@@ -112,8 +112,17 @@ p{
 }
 ```
 
-So, let’s use these to adjust the avatar image size for small tablet.
+**So, let’s use these to adjust the avatar image size for small tablet.**
 
+3. Next challenge: ensure the `.postcard-section` elements have the correct height at whatever breakpoint you think is best. We need to use the correct css property here. We don't want to give a fixed height as content may get larger and flow past the postcard side boundry. We need to set a minimum height that can get larger if the content needs. What would we use here?
+4. Give the `.postcard-section-title` element a colour and font size (see design). Again, here we can use another macro query to start it at mobile size then adjust it outwards.
+5. Now, to set the everything within `.postcard-section-headergroup` centrally, we will employ `flex`:
+> "The Flexbox Layout (Flexible Box) module (currently a W3C Last Call Working Draft) aims at providing a more efficient way to lay out, align and distribute space among items in a container, even when their size is unknown and/or dynamic (thus the word "flex")." (Chris Coyier, [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+With Flex, you can adjust the way items flow by defining a flow property on the parent, so vertically (`flex-flow: column`) or horizontally (`flex-flow: row`).
+
+We could set the `.postcard-section-headergroup` to column, so all items are flowing the right way. Then how would we set all items in the middle?
+5. We can then give all `.postcard-section` elements a display of flex, so that the `.postcard-section-headergroup` will sit in the middle, and then we have a flex context for the message side that we can use next week.
 
 
 ## Week 5
