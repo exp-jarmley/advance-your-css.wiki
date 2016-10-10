@@ -10,3 +10,32 @@
 
 }
 ```
+
+##@media query bubbling in LESS
+
+```
+@smallTablet: unit(760/16,em);
+
+/** 
+* Without bubbling 
+**/
+p{
+	color: red;
+}
+@media screen and(min-width: @smallTablet) {
+	p {
+    	color: blue;
+    }
+}
+
+/** 
+* With bubbling 
+**/
+p{
+	color: red;
+    @media screen and(min-width: @smallTablet) {
+    	color: blue;
+    }
+    
+}
+```
