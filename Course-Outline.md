@@ -124,7 +124,6 @@ With Flex, you can adjust the way items flow by defining a flow property on the 
 We could set the `.postcard-section-headergroup` to column, so all items are flowing the right way. Then how would we set all items in the middle?
 5. We can then give all `.postcard-section` elements a display of flex, so that the `.postcard-section-headergroup` will sit in the middle, and then we have a flex context for the message side that we can use next week.
 
-
 ## Week 5
 
 ## Week 6
