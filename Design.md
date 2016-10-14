@@ -9,7 +9,7 @@
 [Artwork file in ai format](https://drive.google.com/open?id=0B4eaJnUM1Pv_M1hCeG80d2xsUFk)
 
 ## Notes
-- Each side is 960x600px (96x60rem)
+- Each side is 960x600px (96x60rem) (Large screen only)
 
 ### Colours
 - Bright yellow #FFDE17
