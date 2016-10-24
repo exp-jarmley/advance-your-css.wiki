@@ -126,6 +126,31 @@ We could set the `.postcard-section-headergroup` to column, so all items are flo
 
 ## Week 5
 
+This week, we're going to use [flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) in combination with media queries to refine the layout of the postcard front and to lay out the postcard back :)
+
+### The properties we will use:
+
+- `display` Setting this to `flex` sets the display context to flex. To be applied to the parent element
+- `flex-direction` Flex works on an axis (ie content will flow vertically or horizontally). Using flex-direction you have control of how it flows
+- `align-items` align flex children prependicular to the flex axis
+- `justify-content` align flex children along the flex axis
+- `flex-grow` The space flex children take up along an axis is distributed automatically. Once their natural widths are taken into account, flex-grow dictates proportionally how the remaining space is shared between the children:
+> "If all items have flex-grow set to 1, the remaining space in the container will be distributed equally to all children. If one of the children has a value of 2, the remaining space would take up twice as much space as the others (or it will try to, at least)." - CSS Tricks
+- `flex-shrink` Similar to `flex-grow`. Proportionally how children should shrink once their natural widths are taken into account. Negative values won't work
+
+### The challenge (carried over from week 4)
+
+Using these properties, how do we:
+
+- Center the children of `postcard-section-headergroup` both vertically and hoizontally? (these are `.postcard-section-title`, `.postcard-avatar` and `postcard-fliptrigger`).
+- Center `.postcard-section-headergroup` within `.postcard-section--header`?
+- Create two even columns from the `.postcard-message` and `.postcard-highlights` elements within `.postcard-section--message` for large screens only? When they are at small screen width we'd need them to stack on to of one another (there is a flex property listed above that is perfect for this ;) )
+
+Bonus: Create the border between the two columns (do we need this for smaller screens? May want to check the designs). For this we can use [border](https://developer.mozilla.org/en/docs/Web/CSS/border).
+
+
+
+
 ## Week 6
 
 ## Week 7
