@@ -128,6 +128,8 @@ We could set the `.postcard-section-headergroup` to column, so all items are flo
 
 This week, we're going to use [flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) in combination with media queries to refine the layout of the postcard front and to lay out the postcard back :)
 
+[I have created a codepen demo you can play with](http://codepen.io/jackarmley/pen/JRkBkJ)
+
 ### The properties we will use:
 
 - `display` Setting this to `flex` sets the display context to flex. To be applied to the parent element
@@ -147,9 +149,6 @@ Using these properties, how do we:
 - Create two even columns from the `.postcard-message` and `.postcard-highlights` elements within `.postcard-section--message` for large screens only? When they are at small screen width we'd need them to stack on to of one another (there is a flex property listed above that is perfect for this ;) )
 
 Bonus: Create the border between the two columns (do we need this for smaller screens? May want to check the designs). For this we can use [border](https://developer.mozilla.org/en/docs/Web/CSS/border).
-
-
-
 
 ## Week 6
 
