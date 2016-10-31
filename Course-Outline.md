@@ -43,6 +43,7 @@
     - [Absolute positioning](https://developer.mozilla.org/en/docs/Web/CSS/position)
     - z-index (layering for absolute positioning elements)
     - Centering an absolutely positioned element using [negative margins](http://www.vanseodesign.com/blog/demo/vertical-centering/positioning-margins.php)
+- You'll need to colour the sun graphic yellow. To do this, take a look at the methods [here](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 - Ensure the `.postcard-section-headergroup` element sits within the `.postcard-section` element. For this, we are going to use flexbox. This is a new CSS layout model. I'd suggest playing [Flexbox Froggy](http://flexboxfroggy.com/) to wrap your heads round the concepts
 
 ## Week 4
@@ -151,6 +152,53 @@ Using these properties, how do we:
 Bonus: Create the border between the two columns (do we need this for smaller screens? May want to check the designs). For this we can use [border](https://developer.mozilla.org/en/docs/Web/CSS/border).
 
 ## Week 6
+
+This week, we'll refine the layout of the postcard back, concentrating largely on the styled list. Challenges are:
+
+1. Position and style the blue stamp (remember, only for larger screens).
+2. Create the border between the two columns (carried over from week 5). 
+3. Size all the type correctly according to the designs. You'll notice that for some I haven't included mobile sizes - use your aesthetic judgement here!
+4. Style the numbered list.
+
+See how many challenges you can tackle. I can understand that you may still be completing the flexbox work from week 5 so we'll see how we go!
+
+
+### Challenge 1: Blue stamp
+
+The blue stamp is an svg file, so the methods we used in week 3 to position and colour it should apply the same (remember the `svg > * { fill: rebeccapurple;}` method).. Remember, it is positioned to the top and right of the `.postcard-highlights` element and is only relevent for larger screen sizes.
+
+### Challegne 2:  Border between the two columns
+
+For the border we can use [border](https://developer.mozilla.org/en/docs/Web/CSS/border). Remember, it is only relevent for larger screen sizes. Also bear in mind that borders can be applied to any side of an element, so use the markup you have! If you want to be super fancy and control the size of the border dashes you can use this [CSS gradients border trick](http://codepen.io/jackarmley/pen/gwJZVE).
+
+### Challenge 3: Style that type!
+
+Reference [the designs](https://github.com/exp-jarmley/advance-your-css/wiki/Design) to size the heading, message text and list text. If you find that - once in the browser - the type sizes feel wrong, then adjust by eye. Also, feel free to use different colours / fonts. You don't need to slavishly follow the design :)
+
+### Challenge 4: Styling the list
+
+Under the hood, this is a `<ol>` (ordered list) element, intended to show a list of items that make sense in a specific order. However, the numerals are beyond our stylistic control, so we need a little trickery here. Using `counter` properties is the key. To figure out how, take a read of Chris Coyier's article [Numbering in style](https://css-tricks.com/numbering-in-style/). Let's look at the details:	
+
+#### Step 1: Setup and create the custom numerals
+1. This list is intended to be reusable, therefore you should write the styles under the `//5. Components` comment.
+2. Just like Chris's article, use a pseudo `:before` element, on the `.herolist-item` elements to create the numeral.
+3. The numeral has a slightly larger text size than the list text itself. If you like the look of this, reference [the designs](https://github.com/exp-jarmley/advance-your-css/wiki/Design). If not, leave as-is.
+
+#### Step 2: Style the numerals
+Like in week 3, we will use absolute positioned elements layered together to make each numeral. They are like so:
+
+- Positioning parent: `.herolist-item` (the list item)
+- Bottom layer: `.herolist-item-icon` (the sun icon)
+- Top layer `.herolist-item:before` (the numeral)
+
+Things to bear in mind:
+
+1. The sun and numeral have a specific size. Check the designs.
+2. Once the sun and numeral are absolutely positioned, everythign will shift up. Somewhere, a min height is needed. Also, the list text will shift left. How can we space this so it sits slighty away from the icon?
+3. The list text will not be centered with the numeral. You can use flex here.
+4. The numeral itself won't be centred. Again, you can use flex for this.
+5. The sun can be coloured in the same way we did in week 3 (remember the `svg > * { fill: rebeccapurple;}` method).
+
 
 ## Week 7
 
