@@ -16,6 +16,7 @@
 - Burnt orange #F15A29
 - Bright red #EF4136
 - Rusty red #BE1E2D
+- Water #00AEEF
 - White #fff
 - Black #000
 
@@ -43,7 +44,7 @@
 - List is 42px Jenna Sue; bullets are 90px square with 50px Jenna Sue numeral
 - List bullets are coloured: Burnt Orange, Bright Red, Rusty Red
 - 1px dashed black line in the middle to separate the list and the message
-- Stamp is 142x106px
+- Blue stamp is 142x106px (large screen only)
 - Background pattern is 175x175px
 
 ### Available fonts
