@@ -181,8 +181,9 @@ Under the hood, this is a `<ol>` (ordered list) element, intended to show a list
 
 #### Step 1: Setup and create the custom numerals
 1. This list is intended to be reusable, therefore you should write the styles under the `//5. Components` comment.
-2. Just like Chris's article, use a pseudo `:before` element, on the `.herolist-item` elements to create the numeral.
-3. The numeral has a slightly larger text size than the list text itself. If you like the look of this, reference [the designs](https://github.com/exp-jarmley/advance-your-css/wiki/Design). If not, leave as-is.
+2. We need to remove the browser-default numerals. We can use a property like `list-style` to do this, but take a look at what happens if you change the display property of each `.herolist-item`;)
+3. Just like Chris's article, use a pseudo `:before` element, on the `.herolist-item` elements to create the numeral.
+4. The numeral has a slightly larger text size than the list text itself. If you like the look of this, reference [the designs](https://github.com/exp-jarmley/advance-your-css/wiki/Design). If not, leave as-is.
 
 #### Step 2: Style the numerals
 Like in week 3, we will use absolute positioned elements layered together to make each numeral. They are like so:
@@ -194,7 +195,7 @@ Like in week 3, we will use absolute positioned elements layered together to mak
 Things to bear in mind:
 
 1. The sun and numeral have a specific size. Check the designs.
-2. Once the sun and numeral are absolutely positioned, everythign will shift up. Somewhere, a min height is needed. Also, the list text will shift left. How can we space this so it sits slighty away from the icon?
+2. Once the sun and numeral are absolutely positioned, everything will shift up. Somewhere, a min height is needed. Also, the list text will shift left. How can we space this so it sits slighty away from the icon?
 3. The list text will not be centered with the numeral. You can use flex here.
 4. The numeral itself won't be centred. Again, you can use flex for this.
 5. The sun can be coloured in the same way we did in week 3 (remember the `svg > * { fill: rebeccapurple;}` method).
