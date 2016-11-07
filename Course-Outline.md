@@ -203,4 +203,15 @@ Things to bear in mind:
 
 ## Week 7
 
+Depending on where you are, you can either carry on with the challenges from Week 6 or tackle the buttons that flip the card.
+
+There are two buttons, one inside `.postcard-section-headergroup` and one inside `.postcard-section--message`.
+
+### Things to consider
+
+- The button uses an svg `<use />` icon that sits before the text, similar to the `.herolist`. To style it, you can use the same techniuqes that you've used on the `.herolist` sun bullets.
+- Both button share a lot of the same properties, so think about creating a shared ruleblock for `.postcard-fliptrigger`, then seeing what needs to change when the buttons are located on the front and back sides of the postcard.
+- The svg icon can be coloured using the same technique you've used for the `.herolist` bullets and the avatar sun background.
+- Why not try adding a nice effect to give the user feedback once they hover over the button?
+
 ## Week 8
