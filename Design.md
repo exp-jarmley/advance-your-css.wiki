@@ -19,6 +19,7 @@
 - Water #00AEEF
 - White #fff
 - Black #000
+- Charcoal #8e8e8e
 
 ### Media query breakpoints
 - Mobile (320px min width)
@@ -32,6 +33,7 @@
   - 50px (small screen)
   - 80px (large screen) 
 - Button text is 18px Open Sans
+- Button icon is 40px square
 - Avatar:
   - 200px for container with sun; 125px for avatar image (small screen)
   - 295px for container with sun; 200px for avatar image (large screen)
@@ -43,7 +45,7 @@
 - Highlights title is 64px (60px small screen) Jenna Sue
 - List is 42px Jenna Sue; bullets are 90px square with 50px Jenna Sue numeral
 - List bullets are coloured: Burnt Orange, Bright Red, Rusty Red
-- 1px dashed black line in the middle to separate the list and the message
+- 2px dashed black line in Charcoal. Set in the middle to separate the list and the message
 - Blue stamp is 142x106px (large screen only)
 - Background pattern is 175x175px
 
