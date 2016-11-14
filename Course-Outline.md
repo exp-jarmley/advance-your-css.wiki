@@ -224,7 +224,7 @@ This week we'll be adding the flip styles! To flip the card we'll need to keep 5
 4. We need to utilize the `.is--flipped` modifier class that gets added to the `.postcard` element once a flip button is pressed, to add the styles to flip the card around.
 5. We need to consider what media query this should take place from. This would presumably be the point at which your postcard goes from the small screen (mobile) layout to the larger screen (desktop) layout.
 
-### Step 1: Keying off a modernizr class, and wrapping our whole 3d flip style block in the appropriate breakpoint
+### Step 1: Keying off a modernizr class, and wrappign our whole 3d flip style block in the appropriate breakpoint
 
 These styles are an enhancement, so should be defined after your existing postcard styles. I'd make a fresh style block at the comment we added in week 1: `//6d. 3d flip styles`.
 
@@ -277,3 +277,60 @@ Start your style block with the relevent media query, the right within that the 
   }
 }
 ```
+
+### Step 2: Getting our postcard sides 3D ready
+
+If we imagine a physical postcard, what we need to do is stack both sides on top of each other, then spin the backside round so it is glued to the front:
+
+- Ensure the `.postcard` has a relative position and a height, as this is the positioning context for both `.postcard-section` elements.
+- Set both `.postcard-section` elements to be absolutely positioned. As they are set with a display of `flex`, they may shrink in width.
+- The back `.postcard-section`, once stuck to the front will be the wrong way round. This will need to be rotated round so the front faces away from us. This involves [rotating it along it's Y-axis](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotateY)
+- Consider whether `z-index` needs to be used to ensure the front of the postcard sits about the back.
+- You may want to have the postcard sitting in the middle of the page. This would involve setting the appropriate centering `flex` propertues on the `<body />` tag. To ensure it is always at minimum the height of the viewport, why don't you try assigning it a `min-height` value using [viewport units?](https://developer.mozilla.org/en-US/docs/Web/CSS/length)
+
+### Step 3: Prep for 3d
+
+The positioning steps will ensure the postcard sits in the middle of the page and feels more postcard-like. However, there are some steps we need to take to get our postcard ready for the faux 3d effect. The way it's going to work is:
+
+1. We will give some fake perspective between the `.postcard` element and the user. If we don't do this, the flip effect will appear flat. 
+2. We will use the `.postcard-flipper` element to apply the initial flip properties. This ensures the `.postcard` parent element remains an anchored container. We will also apply a single property to each `.postcard-section` element to ensure we minimise memory usage during the flip.
+3. When the flip button is clicked and the `.is--flipped` class is applied to `.postcard`, we'll rotate the whole `.postcard-flipper` element 180deg along it's Y-axis. When the button is clicked again, this rotate property will be removed so the flipper element will naturally rotate back to 0deg.
+4. We'll use the CSS `transition` property to ensure this flipping effect happens over time.
+
+#### Applying perspective
+
+We will apply perspective to the `.postcard` element. Take a look at the [perspective property on MDN](https://developer.mozilla.org/en/docs/Web/CSS/perspective). You'll see that the higher the value, the farther away our virtual camera will get from the object that perspective is applied to. Once the flipping effect is working, we can adjust this to taste.
+
+#### Minimising memory usage for the elements being flipped
+
+Once we apply 3d properties to the `.postcard-flipper` element, both it's immediate children (the `.postcard-section` elements) will become faux 3d elements. When this happens, the browser will render them as a 3d plane with both sides having the same content. This is no use to us, as we'll only be seeing the front of each side. 
+
+To do this, we can apply [backface-visibility](https://developer.mozilla.org/en-US/docs/Web/CSS/backface-visibility) to each postcard-section element.
+
+#### Making the flipper element 3D ready
+
+We'll apply the following properties to the flipper element:
+
+```
+transform-origin: [value];
+transform-style: [value];
+```
+[transform-origin](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin) changes where any transforms are made from. We need them to be from the center of the element
+[transform-style](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-style) determines whether the children of this element are positioned in 3D-space or are flattened. We need them 3D!
+
+#### Adding the flip!
+
+You'll need to write a rule that rotates the flipper element round, when the `.is--flipped` element is applied to `.postcard`. 
+
+To do this, we can use [rotateY](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotateY) as we did for each `.postcard-section`, or the longhand property [rotate3d](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotate3d).
+
+However you do it, fhe flipper element should rotate around 180deg. I did this on the Y axis, but have a play!
+
+#### Adding a transition
+
+Finally, to ensure the flip happens over time, why not try using the [transition](https://developer.mozilla.org/en-US/docs/Web/CSS/transition) property on the flipper element?
+
+MDN have a great guide called [using CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions) if you'd like to read up more.
+
+That's it! Hopefully you should have a nice flippable postcard to show your mates and loved ones :)
+ 
