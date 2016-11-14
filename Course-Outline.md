@@ -224,7 +224,7 @@ This week we'll be adding the flip styles! To flip the card we'll need to keep 5
 4. We need to utilize the `.is--flipped` modifier class that gets added to the `.postcard` element once a flip button is pressed, to add the styles to flip the card around.
 5. We need to consider what media query this should take place from. This would presumably be the point at which your postcard goes from the small screen (mobile) layout to the larger screen (desktop) layout.
 
-### Step 1: Keying off a modernizr class, and wrappign our whole 3d flip style block in the appropriate breakpoint
+### Step 1: Keying off a modernizr class, and wrapping our whole 3d flip style block in the appropriate breakpoint
 
 These styles are an enhancement, so should be defined after your existing postcard styles. I'd make a fresh style block at the comment we added in week 1: `//6d. 3d flip styles`.
 
