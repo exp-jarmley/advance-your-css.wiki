@@ -215,3 +215,65 @@ There are two buttons, one inside `.postcard-section-headergroup` and one inside
 - Why not try adding a nice effect to give the user feedback once they hover over the button?
 
 ## Week 8
+
+This week we'll be adding the flip styles! To flip the card we'll need to keep 5 things in mind:
+
+1. We want to ensure our flip styles only get applied if the user's browser supports 3d transforms. For this, we can use a [modernizr](https://modernizr.com/) `<html>` class .
+2. We need to set the two postcard sides to absolutely positioned, so that they stack on top of one another (as they would in a physical postcard).
+3. We need to apply properties to the `.postcard-flipper` element to give it faux 3d properties, otherwise the transiton will appear flat.
+4. We need to utilize the `.is--flipped` modifier class that gets added to the `.postcard` element once a flip button is pressed, to add the styles to flip the card around.
+5. We need to consider what media query this should take place from. This would presumably be the point at which your postcard goes from the small screen (mobile) layout to the larger screen (desktop) layout.
+
+### Step 1: Keying off a modernizr class, and wrappign our whole 3d flip style block in the appropriate breakpoint
+
+These styles are an enhancement, so should be defined after your existing postcard styles. I'd make a fresh style block at the comment we added in week 1: `//6d. 3d flip styles`.
+
+Firstly, we can use modernizr to ensure the style only gets applied if the user's browser supports 3d transforms. Modernizr is a Javascript library that was installed as a gulp package when we ran `npm install`. It runs tiny tests against the browser to check for all manner of HTML, CSS and JS features then adds classes to the `<html />` tag so you can use those classes as style hooks. An example:
+
+```
+// Add a style for a paragraph tag that will only be applied
+// if the browser doesn't support background-size
+p {
+  background-size: cover;
+}
+.no-backgroundsize {
+ p {
+   background: url('./kitten.jpg');
+ }
+}
+
+// With the LESS & operator, this is even simpler.
+// This produces the same output CSS
+p {
+ background-size: cover;
+ .no-backgroundsize & {
+   background: url('./kitten.jpg');
+ }
+}
+
+```
+
+This is far cleaner and easier to manage than the old way of writing styles in a way a specific browser wouldn't understand so it would ignore them. Before modernizr came along, this was the way we detected versions of ie and were able to work around their quirks. We used to have to use [conditional comments](http://www.quirksmode.org/css/condcom.html) for ie, or wierder hacks like [*property: value](http://www.webdevout.net/css-hacks#unrecommended-asterisk_prefix):
+
+```
+// Applies the color for IE 7 and below
+p {
+  *color: red;
+}
+```
+Rather than coming prebaked with a set of tests, our gulp modernizr plugin will look for occurances of valid modernizr class names in any css/js file in our project and will generate a modernizr file with the matching tests.
+
+We need a test for `CSS Transforms 3D`. Easiest way to find what name to use is to search for this on [the modernizr docs site](https://modernizr.com/download?setclasses):
+1. Search in the "Type a browser feature" field for `CSS Transforms 3D`.
+2. Click the resulting test and under "usage" you'll see the class name you need to use.
+
+Start your style block with the relevent media query, the right within that the modernizr class. This will ensure this whole style block only gets applied at the relevent media query and only for browsers supporting 3d transforms. For example:
+
+```
+//6d. 3d flip styles
+@media screen and(min-width: [Whatever media query you've chosen]) {
+  .[the modernizr class to detect CSS Transforms 3D ] {
+    // Styles here
+  }
+}
+```
